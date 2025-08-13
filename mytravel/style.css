@@ -1,0 +1,82 @@
+
+body {
+    font-family: Inter;
+    margin: 0;
+}
+
+.header{
+    background-color: #F55A5A;
+    color: white;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header-img {
+    width: 28px;
+    margin-right: 7px;
+}
+.header-title{
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+.journal-entry{
+    display: flex;
+    margin-top: 30px;
+}
+
+article.journal-entry .feature-image-container {
+    width: 125px;
+    height: 168px;
+    overflow: hidden;
+    border-radius: 5px;
+    flex-shrink: 0;
+    margin-right: 19px;
+    padding: 20px;
+    
+}
+
+.feature-image-container >img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.info-container {
+    margin-top: 18px;
+}
+.info-container span.country {
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    margin-right: 12px;
+}
+.info-container > img{
+    width: 7px;
+}
+.info-container a {
+    color: #2B283A;
+    font-size: 0.7rem;
+}
+
+.info-container a:visited {
+    color: #918E9B;
+}
+
+.info-container h2.entry-title {
+    margin-top: 7px;
+    margin-bottom: 17px;
+}
+
+.info-container p.trip-dates {
+    font-weight: bold;
+}
+
+.info-container p.entry-text {
+    line-height: 1.5;
+    font-size: 0.8rem;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;  
+    overflow: hidden;
+}
